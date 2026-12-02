@@ -75,7 +75,7 @@ int GetStepIndex(int level, int stepCount)
     {
         return 0;
     }
-    //guarda el total de indices, osea desde que sube hasta que baja 12321 en total son 5
+    //guarda el total de indices, osea desde que sube hasta que baja  ej (12321, en total son 5)
     int mirrorCycle = 2 * (stepCount - 1);
     //es el indice que esta parado actualmente
     int stepIndex = level % mirrorCycle;
@@ -127,8 +127,8 @@ void drawStep(Vector3 center, Vector3 halfWidth, Vector3 halfDepth, Vector3 half
     Vector3 top3 = getCorner(center, halfWidth, halfDepth, halfHeight, 1, 1, 1);
     Vector3 top4 = getCorner(center, halfWidth, halfDepth, halfHeight, -1, 1, 1);
 
-    drawFace(bottom1, bottom2, bottom3, bottom4, BROWN);
-    drawFace(top1, top2, top3, top4, BEIGE);
+    drawFace(bottom1, bottom2, bottom3, bottom4, RED);
+    drawFace(top1, top2, top3, top4, BLUE);
     drawFace(bottom1, bottom2, top2, top1, GOLD);
     drawFace(bottom2, bottom3, top3, top2, ORANGE);
     drawFace(bottom3, bottom4, top4, top3, GOLD);
